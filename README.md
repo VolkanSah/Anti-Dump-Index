@@ -1,6 +1,6 @@
 #  Anti Dump Index (ADI) 
 ##### Anti-Dump-Algorithm by "The Wallet Liberation Front"
-> [Example Usage](https://github.com/VolkanSah/SmolLM2-customs)
+> [Example Usage](https://github.com/VolkanSah/SmolLM2-customs) - for Fintuning
 
 > **Weeding out the nonsense and fostering clarity.**
 > *We measure "Dumpiness" by quantifying Noise vs. Effort, Context, and Details.* 😅
